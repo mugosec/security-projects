@@ -1,11 +1,12 @@
 # security-projects
 
-Open-source security tools, automation utilities, and practical AppSec / Web3 tooling by **mugosec**.
+Open-source security tools, automation utilities, and practical AppSec / AI / Web3 tooling by **mugosec**.
 
 ## Standalone Repositories
 
 | Tool | Language | Highlights |
 |------|----------|------------|
+| [**mcp-audit**](https://github.com/mugosec/mcp-audit) | Python | Zero-dependency security auditor for AI coding workspaces, MCP server configs, agent skills (`SKILL.md`, `AGENTS.md`, `.cursorrules`), Trojan Source BiDi injection & SHA-256 rug-pull drift (`SARIF v2.1.0`, GitHub Action) |
 | [**secret-scan**](https://github.com/mugosec/secret-scan) | Python | Zero-dependency secrets scanner for codebases, staged git diffs, and commit history — 55+ rules (AI/LLM, Cloud, Web3), Shannon entropy, native SARIF v2.1.0, GitHub Action & pre-commit hook |
 
 ## Philosophy
